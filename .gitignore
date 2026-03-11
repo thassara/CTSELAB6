@@ -1,0 +1,50 @@
+# ==============================
+# Java / Maven build artifacts
+# ==============================
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven helper files
+.releaseBackup
+.versionsBackup
+dependency-reduced-pom.xml
+
+# ==============================
+# Logs and runtime files
+# ==============================
+*.log
+logs/
+*.pid
+*.seed
+hs_err_pid*
+replay_pid*
+
+# ==============================
+# IDE / Editor files
+# ==============================
+.idea/
+*.iml
+.vscode/
+
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Environment / local overrides
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Docker and temporary files
+# ==============================
+*.tmp
+*.swp
